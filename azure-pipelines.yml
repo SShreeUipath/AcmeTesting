@@ -33,3 +33,10 @@ steps:
     orchestratorConnection: 'OrchCICD'
     packagesPath: '$(Build.ArtifactStagingDirectory)\Output'
     folderName: 'Shared'
+- task: UiPathTest@6
+  inputs:
+    testTarget: 'TestSet'
+    orchestratorConnection: 'OrchCICD'
+    projectKey: 'TCS'
+    testSet: 'TCS:83'
+    folderName: 'Shared'
