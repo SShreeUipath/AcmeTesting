@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XTi7rfRAbEWwja-n1xxnYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="104dfdfb-c939-46c0-9ba6-115eb5b9bc4b" CvElementArea="302, 966, 260, 54" CvTextArea="321, 981, 222, 26" CvTextArgument="Forgot Your Password?" CvType="Button" DesignTimeRectangle="305, 968, 256, 50" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                                 Forgot Your Password?                             ' tag='A' /&gt;" Guid="c5508c30-44ff-4b1f-9209-f09e9400f9e9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="c447617692ee6b732b14fa3bde223cd3.jpg" xmlns="">0OW51qkETtkO_XJEYD7_-Qg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

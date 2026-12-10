@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Log In",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "hW5-6acnzUaLZYB3N2Z1zg",
+  "Reference": "7KjftwtjI0OHKam0QWCqTQ/hW5-6acnzUaLZYB3N2Z1zg",
+  "ParentRef": "7KjftwtjI0OHKam0QWCqTQ/5POx27QmuEqo25_FoOyMfg",
+  "Created": "2026-12-10T13:08:26.0806309Z",
+  "Updated": "2026-12-10T13:08:26.0806309Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

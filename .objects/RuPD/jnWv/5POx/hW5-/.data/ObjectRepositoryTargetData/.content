@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rqfDBKP40U2Ig-tNqf0Hkw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="104dfdfb-c939-46c0-9ba6-115eb5b9bc4b" CvTextArea="1754, 303, 61, 25" CvTextArgument="Log In" CvType="Text" DesignTimeRectangle="1734, 276, 103, 75" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log In' parentid='bs-example-navbar-collapse-1' tag='A' /&gt;" Guid="8a95138d-56d3-4ba2-b833-0e4f7152d0b6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="86e1f6f6c36c5b1723216a92cc2db9c4.jpg" xmlns="">0xVY63Rhmik6OYNjXQ27xzg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

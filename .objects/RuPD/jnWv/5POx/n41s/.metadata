@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Forgot Your Password?",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "n41sVHng4UqqOEMMdyrmpA",
+  "Reference": "7KjftwtjI0OHKam0QWCqTQ/n41sVHng4UqqOEMMdyrmpA",
+  "ParentRef": "7KjftwtjI0OHKam0QWCqTQ/5POx27QmuEqo25_FoOyMfg",
+  "Created": "2026-12-10T13:08:26.5527419Z",
+  "Updated": "2026-12-10T13:08:26.5527419Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Remember Me",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "doEyVG09D0KDefhJF_Pa_Q",
+  "Reference": "7KjftwtjI0OHKam0QWCqTQ/doEyVG09D0KDefhJF_Pa_Q",
+  "ParentRef": "7KjftwtjI0OHKam0QWCqTQ/5POx27QmuEqo25_FoOyMfg",
+  "Created": "2026-12-10T13:08:26.3459322Z",
+  "Updated": "2026-12-10T13:08:26.3459322Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

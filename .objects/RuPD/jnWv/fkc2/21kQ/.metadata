@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Welcome, shraddha.shree…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "21kQ8SaiU0WVhhdMXL_ICg",
+  "Reference": "7KjftwtjI0OHKam0QWCqTQ/21kQ8SaiU0WVhhdMXL_ICg",
+  "ParentRef": "7KjftwtjI0OHKam0QWCqTQ/fkc2Z_2KGUGCj723TzPSig",
+  "Created": "2026-12-10T13:16:52.985366Z",
+  "Updated": "2026-12-10T13:16:52.985366Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
