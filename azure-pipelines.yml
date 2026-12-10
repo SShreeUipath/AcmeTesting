@@ -22,7 +22,7 @@ steps:
     projectJsonPath: '$(Build.SourcesDirectory)'
     versionType: 'AutoVersion'
     outputPath: '$(Build.ArtifactStagingDirectory)\Output'
-    orchestratorConnection: 'OrchCICD'
+    orchestratorConnection: 'TM_Orch_CICD'
 - task: PublishBuildArtifacts@1
   inputs:
     PathtoPublish: '$(Build.ArtifactStagingDirectory)'
@@ -30,13 +30,13 @@ steps:
     publishLocation: 'Container'
 - task: UiPathDeploy@6
   inputs:
-    orchestratorConnection: 'OrchCICD'
+    orchestratorConnection: 'TM_Orch_CICD'
     packagesPath: '$(Build.ArtifactStagingDirectory)\Output'
     folderName: 'Shared'
 - task: UiPathTest@6
   inputs:
     testTarget: 'TestSet'
-    orchestratorConnection: 'OrchCICD'
+    orchestratorConnection: 'TM_Orch_CICD'
     projectKey: 'TCS'
     testSet: 'TCS:83'
     folderName: 'Shared'
