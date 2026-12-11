@@ -28,3 +28,10 @@ steps:
     PathtoPublish: '$(Build.ArtifactStagingDirectory)'
     ArtifactName: 'drop'
     publishLocation: 'Container'
+- task: UiPathTest@6
+  inputs:
+    testTarget: 'TestSet'
+    orchestratorConnection: 'OrchCICD'
+    projectKey: 'TCS'
+    testSet: 'TCS:83'
+    folderName: 'Shared'
